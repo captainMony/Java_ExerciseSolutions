@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Shape2D {
+public class Shape2D extends ClassCaller {
     private double width;
     private double height;
 

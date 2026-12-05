@@ -8,20 +8,7 @@ public class MySortingAttempts extends ClassCaller {
     }
 
 
-    public static int Bqucicksort(){
 
-        return 0;
-    }
-
-    public  static int TESTINGNAMEOFASACALSES (){
-
-        return 0;
-    }
-
-    public static int Aest3(){
-
-        return 0;
-    }
 
 
 }

@@ -13,7 +13,8 @@ public class ClassCaller {
         for (int i = 0; i < temp.size(); i++) {
             String x = temp.get(i);
             allMethods.put(x, i);
-            System.out.println("Placed item: " + x + " -> " + i);
+            System.out.println("Placed item: " + x + " -> " + i + "In obj");
+
         }
     }
 

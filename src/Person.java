@@ -1,4 +1,4 @@
-public class Person {
+public class Person extends ClassCaller {
     private String firstName;
     private String lastName;
     private String[] completedTasks;
